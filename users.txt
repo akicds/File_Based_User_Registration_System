@@ -1,0 +1,16 @@
+1,alice@example.com,25
+2,bob.example.com,17
+3,,30
+4,charlie@example.com,notANumber
+5,diana@example.com,18
+6,joe@example.com,45
+7,maxexample.com,33
+8,alise@example.com,-1
+9,jana@example.com,twenty
+10,,17
+11,a@b.co,20
+12,very.long.email.address.with.many.parts@example-domain.co.uk,45
+13,user+tag+sorting@example.com,33
+14,UPPERCASE@EXAMPLE.COM,29
+15,user.name@example.com,null
+16,user.name@example.com,

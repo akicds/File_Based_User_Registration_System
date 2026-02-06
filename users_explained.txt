@@ -1,0 +1,29 @@
+1,alice@example.com,25
+# VALID: correct format, valid email, age >= 18
+
+2,bob.example.com,17
+# INVALID: email missing '@' AND age is under 18
+
+3,,30
+# INVALID: email is missing (empty field)
+
+4,charlie@example.com,notANumber
+# INVALID: age is not a numeric value (NumberFormatException)
+
+5,diana@example.com,18
+# VALID: correct format, valid email, minimum allowed age
+
+6,joe@example.com,45
+# VALID: correct format, normal adult user
+
+7,maxexample.com,33
+# INVALID: email missing '@'
+
+8,alise@example.com,-1
+# INVALID: age is negative (fails age validation)
+
+9,jana@example.com,twenty
+# INVALID: age is not a number
+
+10,,17
+# INVALID: email missing AND age is under 18
